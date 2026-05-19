@@ -14,8 +14,6 @@ Data disimpan di dalam tabel penjualan dengan skema kolom sebagai berikut:
 1. dashboard.py
 File ini mengatur seluruh tata letak (Layout) aplikasi agar tetap rapi saat di-resize. Panel kiri berisi Form CRUD dan 3 tombol aksi (+ Tambah, Simpan Edit, Hapus) untuk manipulasi data. Panel kanan berisi QTableWidget untuk menampilkan data mentah dan filter kategori.
 
-* Fitur Utama: Klik dipasang pada nomor baris paling kiri (verticalHeader). Saat diklik, satu baris penuh akan tersorot warna biru bersih tanpa kotak putus-putus, dan datanya langsung dilempar otomatis ke form edit di sebelah kiri.
-
 2. chart_widget.py
 File ini berfungsi menyematkan grafik Matplotlib langsung ke dalam layout PySide6. Menampilkan dua jenis chart secara berdampingan: Bar Chart di sebelah kiri (Total Pendapatan per Kategori) dan Line Chart di sebelah kanan (Tren Jumlah Unit Terjual). Grafik ini akan otomatis dibersihkan (.clear()) dan digambar ulang (.draw()) setiap kali ada perubahan data atau filter.
 
@@ -23,4 +21,4 @@ File ini berfungsi menyematkan grafik Matplotlib langsung ke dalam layout PySide
 File lapisan data (data loader) yang berisi kueri SQL murni menggunakan library sqlite3. Bertanggung jawab atas fungsi ambil_data_tabel() untuk filter, fungsi eksekusi CRUD (INSERT, UPDATE, DELETE), serta fungsi fungsi agregat (SUM dan GROUP BY) untuk menyuplai data angka segar ke widget grafik.
 
 4. style.qss
-File QSS untuk menghias estetika aplikasi dengan tema Flat Design premium. Mengatur warna background, border melengkung panel, warna kontras tombol CRUD, dan menghilangkan border kotak putus-putus bawaan tabel. File ini juga memastikan nomor urut tabel ikut berubah warna biru secara seragam saat baris datanya dipilih.
+File QSS untuk mengatur warna background, border melengkung panel, warna kontras tombol CRUD, dan menghilangkan border kotak putus-putus bawaan tabel. File ini juga memastikan nomor  tabel ikut berubah warna saat baris datanya dipilih.
